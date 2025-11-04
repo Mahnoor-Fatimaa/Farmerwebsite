@@ -1,0 +1,229 @@
+/* ===== Base Style ===== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fff4;
+  color: #2e3a23;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background-color: #2e7d32;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.logo i {
+  color: #ffeb3b;
+  margin-right: 8px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  text-decoration: underline;
+  color: #ffeb3b;
+}
+
+/* ===== Forum Container ===== */
+.forum-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* ===== Back Button ===== */
+.back-btn {
+  background: #fdd835;
+  border: none;
+  color: #333;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 6px;
+  padding: 8px 15px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.back-btn i {
+  margin-right: 5px;
+}
+
+.back-btn:hover {
+  background: #ffeb3b;
+}
+
+/* ===== Create Post ===== */
+.create-post {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.create-post h2 {
+  color: #2e7d32;
+  margin-bottom: 1rem;
+}
+
+#postContent {
+  width: 100%;
+  height: 100px;
+  border: 1px solid #c5e1a5;
+  border-radius: 8px;
+  padding: 10px;
+  resize: none;
+  font-family: inherit;
+}
+
+.btn {
+  margin-top: 10px;
+  background-color: #2e7d32;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #388e3c;
+}
+
+/* ===== Post Cards ===== */
+.posts-section h2 {
+  color: #2e7d32;
+  margin-bottom: 1rem;
+}
+
+.post-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.5rem;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+.post-content {
+  margin: 1rem 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* ===== Post Actions ===== */
+.post-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vote-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.vote-btn.upvote {
+  color: #4caf50;
+}
+
+.vote-btn.downvote {
+  color: #e53935;
+}
+
+.comment-btn {
+  background: #ffeb3b;
+  color: #333;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.comment-btn:hover {
+  background: #fdd835;
+}
+
+/* ===== Comments ===== */
+.comments-section {
+  margin-top: 1rem;
+  border-top: 1px solid #eee;
+  padding-top: 0.5rem;
+}
+
+.comment {
+  background: #f1f8e9;
+  border-radius: 8px;
+  padding: 5px 10px;
+  margin-top: 5px;
+  font-size: 0.9rem;
+}
+
+.comment-form {
+  display: flex;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.comment-form input {
+  flex: 1;
+  padding: 5px;
+  border: 1px solid #c5e1a5;
+  border-radius: 6px;
+}
+
+.comment-form button {
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.comment-form button:hover {
+  background: #388e3c;
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  background: #2e7d32;
+  color: white;
+  padding: 1rem;
+  margin-top: 2rem;
+}

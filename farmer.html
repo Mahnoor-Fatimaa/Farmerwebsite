@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farmer Dashboard | Smart Farmer</title>
+  <link rel="stylesheet" href="farmer.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+
+<body>
+  <!-- 🌾 NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">
+      <i class="fa-solid fa-leaf"></i> Smart Farmer
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="weather.html">Weather</a></li>
+      <li><a href="forum.html">Community Forum</a></li>
+      <li><a href="prices.html">Market Prices</a></li>
+      <li><a href="farmer.html" class="active">Farmer Dashboard</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- 🌾 MAIN CONTENT -->
+  <main class="dashboard">
+    <section class="weather-section">
+      <h2><i class="fa-solid fa-cloud-sun"></i> Region Weather Updates</h2>
+      <div class="weather-input">
+        <input type="text" id="regionInput" placeholder="Enter your city or region" />
+        <button id="getWeatherBtn">Get Weather</button>
+      </div>
+      <div id="weatherResult" class="weather-result"></div>
+    </section>
+
+    <section class="prices-section">
+      <h2><i class="fa-solid fa-seedling"></i> Market Prices</h2>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search vegetable or fruit..." />
+      </div>
+
+      <table id="priceTable">
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Category</th>
+            <th>Price (PKR/kg)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- JS will insert rows here -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Smart Farmer | Empowering Farmers 🌾</p>
+  </footer>
+
+  <script src="farmer-dashboard.js"></script>
+</body>
+</html>

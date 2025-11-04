@@ -1,0 +1,119 @@
+
+/* ====== GLOBAL STYLES ====== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #a5d6a7 0%, #fdd835 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* ====== AUTH CONTAINER ====== */
+.auth-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem;
+}
+
+.auth-box {
+  background: #fffef6;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(46, 125, 50, 0.3);
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.auth-box h1 {
+  color: #2e7d32;
+  margin-bottom: 1.5rem;
+}
+
+.auth-box i {
+  color: #fdd835;
+}
+
+/* ====== FORM STYLES ====== */
+.form {
+  display: none;
+  text-align: left;
+}
+
+.form.active {
+  display: block;
+}
+
+.form h2 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 1.5rem;
+}
+
+.input-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  font-weight: 600;
+  color: #2e3d1f;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1.5px solid #cddc39;
+  background: #f9fbe7;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+input:focus {
+  border-color: #2e7d32;
+}
+
+/* ====== BUTTONS ====== */
+.btn-primary {
+  width: 100%;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #1b5e20;
+}
+
+/* ====== SWITCH LINK ====== */
+.switch-text {
+  text-align: center;
+  margin-top: 1rem;
+  color: #4e5d3e;
+}
+
+.switch-text a {
+  color: #fdd835;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.switch-text a:hover {
+  text-decoration: underline;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 480px) {
+  .auth-box {
+    padding: 1.5rem;
+  }
+}

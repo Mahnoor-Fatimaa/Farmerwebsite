@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard | Farmer Portal</title>
+  <link rel="stylesheet" href="weather.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h1><i class="fa-solid fa-seedling"></i> Farmer Weather Dashboard</h1>
+    <div class="nav-links">
+      <a href="farmer-dashboard.html">Dashboard</a>
+      <a href="price.html">Market Prices</a>
+      <a href="forum.html">Community Forum</a>
+      <button id="logoutBtn" class="btn">Logout</button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Search Section -->
+    <section class="search-container">
+      <input type="text" id="cityInput" placeholder="Enter city name" />
+      <button id="searchBtn" class="btn"><i class="fa-solid fa-search"></i> Search</button>
+      <button id="clearHistory" class="btn clear"><i class="fa-solid fa-trash"></i> Clear History</button>
+    </section>
+
+    <!-- Search History -->
+    <aside id="historyContainer">
+      <h3>Search History</h3>
+      <ul id="historyList"></ul>
+    </aside>
+
+    <!-- Current Weather -->
+    <section id="currentWeather" class="weather-box">
+      <h2><i class="fa-solid fa-cloud-sun"></i> Current Weather</h2>
+      <div id="currentDetails"></div>
+    </section>
+
+    <!-- 5-Day Forecast -->
+    <section id="forecast" class="weather-box">
+      <h2><i class="fa-solid fa-calendar-week"></i> 5-Day Forecast</h2>
+      <div id="forecastCards"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>🌿 &copy; 2025 Farmer Portal — Weather Insights for Smarter Farming 🌾</p>
+  </footer>
+
+  <script src="weather.js"></script>
+</body>
+</html>
